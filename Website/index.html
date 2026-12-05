@@ -1,26 +1,284 @@
-
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Jenkins Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sakshi Admane | Cloud Enthusiast</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">Sakshi ♡</a>
 
-        <h1>Welcome to My Website!</h1>
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-        <h2>My First CI/CD Project</h2>
+        <a href="#contact" class="nav-button">
+            Let's Connect →
+        </a>
+    </header>
 
-        <p>This website is deployed using Jenkins and Nginx.</p>
 
-        <button>Explore My Project</button>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
 
-    </div>
+        <div class="hero-content">
+
+            <p class="hello">
+                HELLO, I'M
+            </p>
+
+            <h1>
+                Sakshi <span>Admane</span>
+            </h1>
+
+            <h2>
+                Cloud Enthusiast | DevOps Learner
+            </h2>
+
+            <p class="hero-description">
+                Building skills in AWS, Docker, Jenkins and more...
+                <br>
+                Turning ideas into reality through code and cloud.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="button primary">
+                    View My Projects →
+                </a>
+
+                <a href="#contact" class="button secondary">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-art">
+
+            <div class="blob"></div>
+
+            <div class="sparkle sparkle-one">♡</div>
+            <div class="sparkle sparkle-two">✦</div>
+            <div class="sparkle sparkle-three">♡</div>
+
+            <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+                alt="Creative workspace with people working together"
+                class="hero-image"
+            >
+
+            <div class="floating-card">
+                <span>☁</span>
+                <p>Learning & Building</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About and Skills -->
+    <section class="about-skills">
+
+        <div class="about-section" id="about">
+
+            <div class="about-picture">
+                <div class="picture-decoration"></div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=85"
+                    alt="Laptop and workspace"
+                >
+            </div>
+
+            <div class="about-content">
+
+                <p class="section-label">GET TO KNOW ME</p>
+
+                <h2>About <span>Me</span></h2>
+
+                <p>
+                    I am a Computer Science Engineering graduate
+                    passionate about cloud computing, DevOps
+                    and automation.
+                </p>
+
+                <p>
+                    I enjoy learning new technologies, exploring
+                    AWS services and building practical projects
+                    that help me grow as a cloud professional.
+                </p>
+
+                <a href="#projects" class="text-link">
+                    Know More →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="skills-section" id="skills">
+
+            <p class="section-label">WHAT I WORK WITH</p>
+
+            <h2>My <span>Skills</span></h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon aws">aws</div>
+                    <h3>AWS</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon docker">▣</div>
+                    <h3>Docker</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon jenkins">⚙</div>
+                    <h3>Jenkins</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon linux">🐧</div>
+                    <h3>Linux</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon github">◉</div>
+                    <h3>GitHub</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section class="projects-section" id="projects">
+
+        <div class="section-heading">
+            <p class="section-label">MY WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-icon">☁</div>
+
+                <h3>AWS EC2 + S3</h3>
+
+                <p>
+                    File Upload System using Amazon EC2
+                    and Amazon S3.
+                </p>
+
+                <a href="#" class="text-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-icon">⌘</div>
+
+                <h3>VPC + RDS</h3>
+
+                <p>
+                    Private cloud network with
+                    secure database connectivity.
+                </p>
+
+                <a href="#" class="text-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-icon">∞</div>
+
+                <h3>Docker + Jenkins</h3>
+
+                <p>
+                    CI/CD pipeline for automated
+                    web application deployment.
+                </p>
+
+                <a href="#" class="text-link">
+                    View Project →
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+
+        <div class="contact-content">
+
+            <p class="section-label">LET'S CONNECT</p>
+
+            <h2>Get <span>In Touch</span></h2>
+
+            <p>
+                Feel free to reach out for collaboration,
+                opportunities or just to say hello!
+            </p>
+
+            <div class="social-links">
+
+                <a href="https://www.linkedin.com/" target="_blank">
+                    in
+                </a>
+
+                <a href="https://github.com/" target="_blank">
+                    GH
+                </a>
+
+                <a href="mailto:your-email@example.com">
+                    ✉
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="contact-art">
+            <div class="paper-plane">✈</div>
+            <div class="heart">♡</div>
+            <div class="dotted-line"></div>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Sakshi Admane |
+            Built with ♡ using HTML & CSS
+        </p>
+    </footer>
 
 </body>
 </html>
