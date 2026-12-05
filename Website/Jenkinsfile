@@ -6,30 +6,40 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                echo 'Starting project...'
+                echo 'Starting Jenkins project...'
+                echo 'GitHub repository connected successfully!'
             }
         }
 
         stage('Build') {
             steps {
                 echo 'Checking website files...'
+
                 sh 'ls -la'
-                sh 'test -f website/index.html'
+                sh 'ls -la Website'
+
+                sh 'test -f Website/index.html'
+                sh 'test -f Website/style.css'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deploying website...'
+                echo 'Deploying website to Nginx...'
+
                 sh '''
-                    sudo cp website/index.html /var/www/html/index.html
+                    cp -r Website/. /var/www/html/
                 '''
             }
         }
 
         stage('Verify') {
             steps {
-                echo 'Testing website...'
+                echo 'Verifying website deployment...'
+
+                sh 'test -f /var/www/html/index.html'
+                sh 'test -f /var/www/html/style.css'
+
                 sh 'curl -f http://localhost'
             }
         }
@@ -37,11 +47,12 @@ pipeline {
 
     post {
         success {
-            echo 'Deployment successful!'
+            echo 'Website deployed successfully!'
         }
 
         failure {
-            echo 'Deployment failed!'
+            echo 'Deployment failed. Check Console Output.'
         }
     }
 }
+
